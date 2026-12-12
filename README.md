@@ -76,66 +76,6 @@ A console-based banking application written in **C#** that demonstrates the core
 ### Run the project
 
 ```bash
-git clone https://github.com/mohamedali206800-hub/BankSystem.git
+git clone [https://github.com/mohamedali206800-hub/BankSystem.git](https://github.com/mohamedali206800-hub/BankSystem.git)
 cd BankSystem
 dotnet run
-```
-
----
-
-## 🖥️ Usage
-
-```
-1- Create account:
-2- Deposit
-3- withdraw:
-4- Show balance:
-5- exit:
-Choose:
-```
-
-**Sample session:**
-
-```
-Choose: 1
-Enter IBAN: eg1
-Enter Balance: 1000
-Account Type: 1-savings 2-current
-1
-Account Created. Total Account 1
-
-Choose: 3
-Enter IBAN: eg1
-Enter Withdraw value: 1500
-Withdrawal amount exceeds available balance.
-
-Choose: 3
-Enter IBAN: eg1
-Enter Withdraw value: 600
-Withdrawed. New Balance: 400
-```
-
----
-
-## 🧰 Built With
-
-- **C#**
-- **.NET** console application
-- **Visual Studio Code**
-
----
-
-## 🔮 Future Improvements
-
-- Add `Customer` and `Transaction` classes
-- Transfers between accounts
-- Interest calculation for savings accounts
-- Save data to a file or database
-- Unit tests
-
----
-
-## 👤 Author
-
-**Mohamed Ali**
-GitHub: [@mohamedali206800-hub](https://github.com/mohamedali206800-hub)
